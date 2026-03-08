@@ -78,9 +78,8 @@ The HTML plan is not just a draft. It becomes a **review surface** and a **snaps
 .
 ├── chatgpt-5.4-project-customization.md
 ├── grok-4.20-beta-2-project-customization.md
-├── amazon-q-vscode-rules/
-│   ├── 00-workflow.md
-│   ├── 10-planning-artifacts.md
-│   └── 20-coding-implementation.md
+├── Amazon-Q-00-workflow.md
+├── Amazon-Q-10-planning-artifacts.md
+├── Amazon-Q-20-coding-implementation.md
 └── repo-social-preview.png
 ```
